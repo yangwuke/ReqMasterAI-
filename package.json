@@ -1,0 +1,24 @@
+{
+  "name": "reqmaster",
+  "private": true,
+  "version": "1.0.0-beta",
+  "type": "module",
+  "description": "ReqMaster - 全生命周期需求管理智能助手",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.1.7"
+  },
+  "dependencies": {
+    "@ant-design/icons-vue": "^7.0.1",
+    "ant-design-vue": "^4.2.6",
+    "axios": "^1.12.2",
+    "highlight.js": "^11.11.1",
+    "marked": "^16.4.1",
+    "vue": "^3.5.22"
+  }
+}
